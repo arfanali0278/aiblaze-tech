@@ -51,9 +51,8 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;padding:0 6%;height:68px;dis
 .hero-badge{display:inline-flex;align-items:center;gap:8px;background:rgba(0,229,160,.1);border:1px solid var(--border2);color:var(--g);padding:8px 18px;border-radius:100px;font-size:.78rem;font-weight:700;margin-bottom:2rem;letter-spacing:.8px;text-transform:uppercase}
 .dot{width:7px;height:7px;background:var(--g);border-radius:50%;animation:pulse 2s infinite}
 @keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.4;transform:scale(.6)}}
-.hero h1{font-family:'Syne',sans-serif;font-size:clamp(2.8rem,5vw,4.6rem);font-weight:800;line-height:1.08;letter-spacing:-2.5px;margin-bottom:1.5rem}
-.hero h1 .hl{color:var(--g);position:relative}
-.hero h1 .hl::after{content:'';position:absolute;bottom:-4px;left:0;right:0;height:2px;background:var(--g);border-radius:2px;opacity:.4}
+.hero h1{font-family:'Syne',sans-serif;font-size:clamp(2.6rem,4.5vw,4.2rem);font-weight:800;line-height:1.12;letter-spacing:-2px;margin-bottom:1.5rem}
+.hero h1 .hl{color:var(--g)}
 .hero p{font-size:1.05rem;color:var(--muted);max-width:480px;margin-bottom:2.2rem;line-height:1.9}
 .hero-btns{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:3rem}
 .btn-g{background:var(--g);color:#000;padding:14px 28px;border-radius:10px;font-weight:700;font-size:.95rem;text-decoration:none;display:inline-flex;align-items:center;gap:9px;transition:.25s}
@@ -62,11 +61,10 @@ nav{position:fixed;top:0;left:0;right:0;z-index:200;padding:0 6%;height:68px;dis
 .btn-ghost:hover{border-color:rgba(255,255,255,.25);background:rgba(255,255,255,.05)}
 
 /* STATS */
-.stats{display:flex;gap:0;border:1px solid var(--border);border-radius:16px;overflow:hidden;background:var(--card)}
-.stat-item{flex:1;padding:1.2rem 1rem;text-align:center;border-right:1px solid var(--border)}
-.stat-item:last-child{border-right:none}
-.stat-n{font-family:'Syne',sans-serif;font-size:1.7rem;font-weight:800;color:var(--g);line-height:1}
-.stat-l{font-size:.72rem;color:var(--muted);margin-top:4px;letter-spacing:.3px}
+.stats{display:flex;gap:2.5rem;padding-top:1.8rem;margin-top:1.8rem;border-top:1px solid var(--border);flex-wrap:wrap}
+.stat-item{text-align:left}
+.stat-n{font-family:'Syne',sans-serif;font-size:1.9rem;font-weight:800;color:var(--g);line-height:1}
+.stat-l{font-size:.75rem;color:var(--muted);margin-top:5px;letter-spacing:.3px}
 
 /* HERO RIGHT - DASHBOARD MOCKUP */
 .hero-right{position:relative;animation:fadeUp .9s ease .25s both}
@@ -224,9 +222,7 @@ footer p{color:var(--muted);font-size:.8rem}
   .why-right{position:static}
   .foot-inner{flex-direction:column;text-align:center}
   .foot-links{justify-content:center}
-  .stats{flex-wrap:wrap}
-  .stat-item{flex:1 1 45%;border-right:none;border-bottom:1px solid var(--border)}
-  .stat-item:last-child{border-bottom:none}
+  .stats{gap:1.5rem;flex-wrap:wrap}
 }
 @media(max-width:600px){
   .nav-links{display:none}
@@ -276,8 +272,8 @@ footer p{color:var(--muted);font-size:.8rem}
         <a href="#services" class="btn-ghost">Explore Services <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg></a>
       </div>
       <div class="stats">
-        <div class="stat-item"><div class="stat-n">5+</div><div class="stat-l">Years Exp.</div></div>
-        <div class="stat-item"><div class="stat-n">50+</div><div class="stat-l">Projects Done</div></div>
+        <div class="stat-item"><div class="stat-n">5+</div><div class="stat-l">Years Experience</div></div>
+        <div class="stat-item"><div class="stat-n">50+</div><div class="stat-l">Projects Delivered</div></div>
         <div class="stat-item"><div class="stat-n">20+</div><div class="stat-l">Happy Clients</div></div>
         <div class="stat-item"><div class="stat-n">Free</div><div class="stat-l">Consultation</div></div>
       </div>
